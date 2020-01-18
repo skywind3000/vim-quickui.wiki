@@ -11,7 +11,7 @@ call quickui#menu#reset()
 call quickui#menu#install(...)
 
 
-" change current namespace to abc
+" change current namespace to def
 call quickui#menu#switch('def')
 
 " reset current namespace (def)
