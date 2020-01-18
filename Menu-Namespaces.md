@@ -10,6 +10,7 @@ call quickui#menu#reset()
 " populate the menu in current namespace (abc)
 call quickui#menu#install(...)
 
+
 " change current namespace to abc
 call quickui#menu#switch('def')
 
@@ -19,8 +20,6 @@ call quickui#menu#reset()
 " populate the menu in current namespace (def)
 call quickui#menu#install(...)
 
-" switch to the default namespace
-call quickui#menu#switch('system')
 
 " F7 to open the menu in namespace abc
 noremap <F7> :call quickui#menu#open('abc')<cr>
