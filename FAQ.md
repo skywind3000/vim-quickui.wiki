@@ -1,6 +1,6 @@
-## Different Context Menu for Different Filetype
+## Global Context Menu with Filetype Filter
 
-My global context menu:
+My global context menu (see the last 2 items):
 
 ```VimL
 let g:context_menu_k = [
