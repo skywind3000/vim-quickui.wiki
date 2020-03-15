@@ -28,7 +28,9 @@ nnoremap <silent>K :call quickui#tools#clever_context('k', g:context_menu_k, {})
 
 It will display when I press `K`, but the last two items will display for only C/C++ or python.
 
-And I have independent context menu for some filetypes, like vimwiki:
+## Initialize Context Menu in Ftplugin
+
+I have independent context menu for some filetypes, like vimwiki:
 
 ```VimL
 let g:vimwiki_k_context = [
@@ -45,4 +47,4 @@ let g:vimwiki_k_context = [
 nnoremap <buffer> <silent>K :call quickui#tools#clever_context('wk', g:vimwiki_k_context, {})<cr>
 ```
 
-It is initialized in the `ftplugin/vimwiki.vim` and the keymap is local to buffer.
+It is initialized in the `ftplugin/vimwiki.vim` and the keymap is local to buffer. It is triggered by `K` too, but only for vimwiki.
